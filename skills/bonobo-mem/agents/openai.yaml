@@ -1,0 +1,5 @@
+interface:
+  display_name: "Bonobo-mem"
+  short_description: "Cross-LLM local memory, verified task records, and lossless handoffs"
+policy:
+  allow_implicit_invocation: true
